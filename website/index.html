@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rounding Room — A Network Review Desk</title>
+    <meta
+      name="description"
+      content="Step through floating-point accumulation networks. Separate property-specific proofs, concrete error witnesses, and unresolved cases."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to network desk</a>
+    <header>
+      <a class="brand" href="#"
+        >Rounding Room<span aria-hidden="true">◒</span></a
+      >
+      <nav aria-label="Main">
+        <a href="#desk">Inspect</a><a href="#evidence">Evidence</a
+        ><a href="https://github.com/Harsh23Kashyap/rounding-room"
+          >Repository ↗</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">FLOATING-POINT ARITHMETIC / NETWORK REVIEW</p>
+        <h1>One property passes.<br />Is the sum accurate?</h1>
+        <div class="lead">
+          <p>
+            Not necessarily. Four authored gate-deletion variants passed the
+            nonoverlap check but exceeded their accuracy targets on actual
+            binary64 inputs.
+          </p>
+          <a href="#desk"
+            >Follow an error through the wires
+            <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="numbers">
+          <p><strong>14</strong>network variants</p>
+          <p><strong>3,074</strong>frozen input cases</p>
+          <p><strong>43,036</strong>exact-checked executions</p>
+        </div>
+      </section>
+      <section id="desk" aria-labelledby="desk-heading">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">01 / A PROOF HAS A SCOPE</p>
+            <h2 id="desk-heading">Open the circuit.</h2>
+          </div>
+          <p>
+            Choose a network, inspect its evidence, then step through a real
+            input. All gates here use full TwoSum semantics.
+          </p>
+        </div>
+        <p id="loading" role="status">Loading checked evidence…</p>
+        <button id="retry" hidden>Retry loading</button>
+        <div class="workspace">
+          <div role="group" aria-label="Network selection">
+            <label for="network">Network variant</label
+            ><select id="network" disabled></select>
+            <div id="network-status"></div>
+            <p class="scope">
+              A proved nonoverlap property is not a proof of the error bound.
+              “No failure found” is not correctness.
+            </p>
+            <div class="case-controls">
+              <label for="case">Input case · 1–3,074</label
+              ><input
+                id="case"
+                type="number"
+                min="1"
+                max="3074"
+                value="1"
+                disabled
+              /><button id="load-case" disabled>Load input</button>
+              <div class="witnesses">
+                <button id="error-witness" disabled>First error witness</button
+                ><button id="overlap-witness" disabled>
+                  First overlap witness
+                </button>
+              </div>
+              <p id="case-error" role="status"></p>
+            </div>
+          </div>
+          <div class="circuit">
+            <div class="circuit-top">
+              <p id="case-label">Saved input</p>
+              <span id="stage-label">Stage 0</span>
+            </div>
+            <svg
+              id="diagram"
+              role="img"
+              viewBox="0 0 840 340"
+              aria-labelledby="diagram-title diagram-desc"
+            >
+              <title id="diagram-title">
+                Floating-point accumulation circuit
+              </title>
+              <desc id="diagram-desc">
+                Loading. An equivalent values table follows.
+              </desc>
+            </svg>
+            <div class="step-controls">
+              <button id="back" disabled>← Previous</button
+              ><button id="play" disabled>Play once</button
+              ><button id="next" disabled>Next gate →</button
+              ><button id="reset" disabled>Reset</button>
+            </div>
+            <p id="stage-description" aria-live="polite">
+              Choose a network to inspect its gates.
+            </p>
+            <div class="wire-values" id="wire-values"></div>
+          </div>
+        </div>
+        <div class="verdict" aria-live="polite">
+          <h3>Final output on this input</h3>
+          <p id="case-verdict">No input loaded.</p>
+          <dl>
+            <div>
+              <dt>Exact absolute error</dt>
+              <dd id="absolute">—</dd>
+            </div>
+            <div>
+              <dt>Exact relative error</dt>
+              <dd id="relative">—</dd>
+            </div>
+          </dl>
+        </div>
+        <details>
+          <summary>Read all stages and exact input values</summary>
+          <p id="input-hex"></p>
+          <div
+            class="table-wrap"
+            tabindex="0"
+            role="region"
+            aria-label="Wire values by stage"
+          >
+            <table>
+              <caption>
+                Binary64 values, 17 significant decimal digits
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Stage</th>
+                  <th scope="col">a · retained</th>
+                  <th scope="col">b · retained</th>
+                  <th scope="col">c</th>
+                  <th scope="col">d</th>
+                </tr>
+              </thead>
+              <tbody id="trace-table"></tbody>
+            </table>
+          </div>
+        </details>
+        <div class="notes">
+          <label for="notes"
+            >Review notes <span>Stored only in this browser</span></label
+          ><textarea
+            id="notes"
+            rows="3"
+            maxlength="4000"
+            placeholder="What would you verify before using this network?"
+          ></textarea>
+          <div>
+            <button id="export" disabled>Export review · JSON</button
+            ><button id="csv" disabled>Export trace · CSV</button
+            ><button id="clear">Clear notes</button
+            ><span id="notes-status" role="status"></span>
+          </div>
+        </div>
+      </section>
+      <section id="evidence">
+        <p class="eyebrow">02 / WHAT SURVIVED THE CHECK</p>
+        <div class="evidence-layout">
+          <h2>Proof, failure,<br />or still open.</h2>
+          <div>
+            <details>
+              <summary>Paper, implementation and this addition</summary>
+              <p>
+                This independent study follows
+                <a
+                  href="https://theory.stanford.edu/~aiken/publications/papers/cav25.pdf"
+                  >Automatic Verification of Floating-Point Accumulation
+                  Networks</a
+                >
+                by David K. Zhang and Alex Aiken (CAV 2025). The full paper and
+                its diagrams were reviewed. The two original network shapes and
+                every single-gate deletion form this authored diagnostic.
+              </p>
+              <p>
+                The addition is a review workflow joining property-specific
+                abstract outcomes with exact, replayable concrete evidence. It
+                is not a new accumulation algorithm or a reproduction of the
+                full CAV results.
+                <a
+                  href="https://github.com/Harsh23Kashyap/rounding-room/blob/main/PROTOCOL.md"
+                  >Frozen protocol</a
+                >
+                ·
+                <a
+                  href="https://github.com/Harsh23Kashyap/rounding-room/blob/main/FINDINGS.md"
+                  >Findings</a
+                >
+              </p>
+            </details>
+            <details>
+              <summary>How to read the proof status</summary>
+              <p>
+                The unchanged official SELTZO constraint methods were used at
+                precision 53. A satisfiable base was checked before each
+                negative-property query. UNSAT proves the selected abstract
+                nonoverlap property under that implementation’s assumptions. SAT
+                is only an abstract counterexample; it is not automatically a
+                real floating-point failure.
+              </p>
+              <p>
+                The pinned official repository explicitly warns that its lemma
+                system is being redesigned, with temporary proof-strength
+                regressions. We did not reverify all source lemmas. This
+                limitation applies here. The shortened FastTwoSum implementation
+                and its preconditions are not reproduced: every gate runs full
+                TwoSum semantics.
+              </p>
+            </details>
+            <details>
+              <summary>Corpus, exact checks and limitations</summary>
+              <p>
+                The frozen corpus has three authored strata of 1,024
+                cases—spread exponents, power-of-two boundaries and near
+                cancellation—plus two analytic paper examples. It is not an
+                exhaustive set of floating-point values or a production
+                workload. The exact checker reconstructed all 43,036 output
+                vectors using rational rounding and residuals, and a fresh run
+                reproduced the concrete artifacts byte for byte.
+              </p>
+              <p>
+                Accuracy targets are the paper-derived bounds applied as
+                diagnostic thresholds to the deletions, not proved bounds for
+                those mutations. Exact-zero sums have no relative error; their
+                absolute error is retained. No overflow or underflow occurred in
+                this corpus. Passing samples cannot prove correctness or resolve
+                an abstract counterexample.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Harsh Kashyap · Independent research and implementation</p>
+      <p>
+        SELTZO source by David K. Zhang ·
+        <a href="third-party-license.txt">MIT notice</a>
+      </p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
