@@ -1,0 +1,17 @@
+{
+  "PROTOCOL.md": "a271913565e27b9866fd02eb96381ec35ae6e0d57e12a7b6661a7b28d0bbc1da",
+  "study/inputs.json": "974212e93915ff44663b5c17eb0839fd67ef0603c16414abab4fda7facf466c9",
+  "study/networks.json": "40ff83815408e8bb9ba6c2cc2e5fbcf1d1e4035f2f235776805f6fa67e70447e",
+  "study/generate_inputs.py": "67416a92a484bb23661fddcb281079c8996b1e9f44909ee9f491bf2c4d528070",
+  "study/run_concrete.py": "f011da58a32f2b000942e014b0399170e3b18d437c2be136b22e60e13509bfed",
+  "study/check_concrete.py": "cd63266cb445299f7b42ba48e0f4de0b2b8d9271ee21cd358473d3f78333b40d",
+  "study/run_abstract.py": "2036926dcc656efa9e81fdf15c08faa235d496bf73a9b4708accc113c2edcb8f",
+  "requirements.lock": "ade954f8657d115039c0c462a51655096fa9fdaa6c867dfcfe95e97ad5ad274d",
+  "vendor/fpan/smt_utils.py": "58cd05d9522383ba97e8c9b8b38c5483720f87f1122d30b35cb8bb5fc575bac7",
+  "vendor/fpan/seltzo_lemmas.py": "5f37c342705e1bb9fe133d0b304508ecb73259e80dcc09de3a1a8bbbd25eb2fb",
+  "vendor/fpan/setz_lemmas.py": "bc4676fa9a8418877a38bd70a6de3870643e74335c4eaca3791c6bb9bbe5d6a0",
+  "vendor/fpan/seltzo_variables.py": "459d37aa61d6d3e8f709eaf42a668adf54eb67beb9bef56172b39821403c554b",
+  "vendor/fpan/se_lemmas.py": "ea2fa6d2057e5644f328b21cff6e9973d17e612b24b0ce7a27dec8fea3df19ac",
+  "vendor/fpan/verify_fpan.py": "a6c0f23726aa7b99596e73c74a553af16ab3f95480a11f5b4728a875b2e5492f",
+  "vendor/fpan/LICENSE": "b8f6fb5f81373caddfdb59002993b19fbaad3c588fd32f20c4bfb8ecc4c31bdd"
+}

@@ -1,0 +1,29 @@
+{
+  "source": "https://theory.stanford.edu/~aiken/publications/papers/cav25.pdf",
+  "pages": 28,
+  "layout_lines": 1333,
+  "ranges_read": [
+    [
+      1,
+      300
+    ],
+    [
+      301,
+      650
+    ],
+    [
+      651,
+      1000
+    ],
+    [
+      1001,
+      1333
+    ]
+  ],
+  "complete_to_eof": true,
+  "sha256": "6d2b19f09cb2d4e000a3192f7b7b68db25b30852da53c93967c7780e99785dc1",
+  "figures_rendered_inspection_pending": [],
+  "figures_inspected": [
+    "Figure1 on page2: both six-gate shapes match frozen definitions"
+  ]
+}
