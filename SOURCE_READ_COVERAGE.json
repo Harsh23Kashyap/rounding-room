@@ -1,0 +1,50 @@
+{
+  "current_commit": "20f327dcf2e100f5972dcd66fcb5491d14b17ff6",
+  "fully_read": [
+    "README.md",
+    "LICENSE",
+    "verify_fpan.py",
+    "seltzo_variables.py",
+    "examples/ddadd.fpan",
+    "examples/madd.fpan"
+  ],
+  "partial": {
+    "smt_utils.py": [
+      [
+        1,
+        100
+      ]
+    ],
+    "seltzo_lemmas.py": [
+      [
+        1,
+        65
+      ],
+      [
+        359,
+        388
+      ]
+    ]
+  },
+  "acquired_not_fully_read": [
+    "se_lemmas.py",
+    "setz_lemmas.py",
+    "verify_lemmas.py"
+  ],
+  "historical_commit": "8d56aeabb07727f81d1d27444a3b4c1ab98eede4",
+  "historical_full_read": [
+    "verify_fpan.py",
+    "smt_utils.py",
+    "se_lemmas.py",
+    "seltzo_lemmas.py"
+  ],
+  "historical_partial": {
+    "setz_lemmas.py": [
+      [
+        1,
+        180
+      ]
+    ]
+  },
+  "scope": "No fullrepository or completelemmaformalverificationcoverage claimed."
+}

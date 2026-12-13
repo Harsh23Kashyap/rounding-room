@@ -1,0 +1,328 @@
+[
+  {
+    "network": "ddadd-original",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "ddadd-delete-1",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 2622,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": {
+      "case": 0,
+      "trace": [
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ]
+      ]
+    }
+  },
+  {
+    "network": "ddadd-delete-2",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "ddadd-delete-3",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 2775,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": {
+      "case": 0,
+      "trace": [
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ]
+      ]
+    }
+  },
+  {
+    "network": "ddadd-delete-4",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "ddadd-delete-5",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "ddadd-delete-6",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "madd-original",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "madd-delete-1",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 2481,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": {
+      "case": 0,
+      "trace": [
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ]
+      ]
+    }
+  },
+  {
+    "network": "madd-delete-2",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "madd-delete-3",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "madd-delete-4",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": null
+  },
+  {
+    "network": "madd-delete-5",
+    "cases": 3074,
+    "nonoverlap_failures": 0,
+    "error_target_exceedances": 1927,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": null,
+    "first_error_witness": {
+      "case": 0,
+      "trace": [
+        [
+          "-0x1.97e5bc978d240p+1",
+          "0x1.de4f8ddcfd334p+11",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ],
+        [
+          "0x1.dde9946dd74ffp+11",
+          "0x1.c000000000000p-43",
+          "-0x1.0000000000000p-53",
+          "0x0.0p+0"
+        ]
+      ]
+    }
+  },
+  {
+    "network": "madd-delete-6",
+    "cases": 3074,
+    "nonoverlap_failures": 264,
+    "error_target_exceedances": 0,
+    "zero_exact_sum_cases": 43,
+    "first_nonoverlap_witness": {
+      "case": 4,
+      "trace": [
+        [
+          "-0x1.2cab532627994p-15",
+          "-0x1.7e1db533f27efp+14",
+          "0x0.0p+0",
+          "0x1.0000000000000p-41"
+        ],
+        [
+          "-0x1.7e1db53d57d99p+14",
+          "0x1.b3b0cd8000000p-40",
+          "0x0.0p+0",
+          "0x1.0000000000000p-41"
+        ],
+        [
+          "-0x1.7e1db53d57d99p+14",
+          "0x1.b3b0cd8000000p-40",
+          "0x1.0000000000000p-41",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.7e1db53d57d99p+14",
+          "0x1.b3b0cd8000000p-40",
+          "0x1.0000000000000p-41",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.7e1db53d57d99p+14",
+          "0x1.b3b0cd8000000p-40",
+          "0x1.0000000000000p-41",
+          "0x0.0p+0"
+        ],
+        [
+          "-0x1.7e1db53d57d99p+14",
+          "0x1.19d866c000000p-39",
+          "0x0.0p+0",
+          "0x0.0p+0"
+        ]
+      ]
+    },
+    "first_error_witness": null
+  }
+]

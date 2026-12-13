@@ -1,0 +1,14 @@
+ddadd-original sat unsat
+ddadd-delete-1 sat unsat
+ddadd-delete-2 sat unsat
+ddadd-delete-3 sat unsat
+ddadd-delete-4 sat unsat
+ddadd-delete-5 sat unsat
+ddadd-delete-6 sat sat
+madd-original sat unsat
+madd-delete-1 sat unsat
+madd-delete-2 sat unsat
+madd-delete-3 sat unsat
+madd-delete-4 sat unsat
+madd-delete-5 sat unsat
+madd-delete-6 sat sat

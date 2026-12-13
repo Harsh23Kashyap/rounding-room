@@ -1,0 +1,14 @@
+{
+  "INPUT_FREEZE.json": "639322463711d8765fee745e6e88dfafecddebaae8326e3041b60ac9710adf18",
+  "study/run_abstract.py": "2036926dcc656efa9e81fdf15c08faa235d496bf73a9b4708accc113c2edcb8f",
+  "study/run_concrete.py": "f011da58a32f2b000942e014b0399170e3b18d437c2be136b22e60e13509bfed",
+  "study/check_concrete.py": "cd63266cb445299f7b42ba48e0f4de0b2b8d9271ee21cd358473d3f78333b40d",
+  "study/generate_inputs.py": "67416a92a484bb23661fddcb281079c8996b1e9f44909ee9f491bf2c4d528070",
+  "study/inputs.json": "974212e93915ff44663b5c17eb0839fd67ef0603c16414abab4fda7facf466c9",
+  "study/networks.json": "40ff83815408e8bb9ba6c2cc2e5fbcf1d1e4035f2f235776805f6fa67e70447e",
+  "study/concrete.jsonl": "dec09983d497f49d34dc727a76adee74992e7cdec15b8fb4d236587e67479a9f",
+  "study/concrete-summary.json": "69608dc7a236a8a320fce3cea201c855a5407f234c3f3a4553259fc307915e3f",
+  "study/abstract-results.json": "c9d2cf50a6374129fb4d1090710019d674a514ba35a0f5fccc4c40ffd5566f20",
+  "study/joined-summary.json": "27c4c5be56bbd8eff3c53bc61b377d6af33186e56791b53a0a138558f5e84ca9",
+  "FINDINGS.md": "def4e34f6a4095a9fc04fdef7b83fcaa110964004b48857bf5d4c83b26ece8de"
+}

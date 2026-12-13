@@ -1,0 +1,86 @@
+[
+  {
+    "network": "ddadd-original",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "ddadd-delete-1",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 2622
+  },
+  {
+    "network": "ddadd-delete-2",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "ddadd-delete-3",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 2775
+  },
+  {
+    "network": "ddadd-delete-4",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "ddadd-delete-5",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "ddadd-delete-6",
+    "abstract_nonoverlap": "sat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "madd-original",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "madd-delete-1",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 2481
+  },
+  {
+    "network": "madd-delete-2",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "madd-delete-3",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "madd-delete-4",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 0
+  },
+  {
+    "network": "madd-delete-5",
+    "abstract_nonoverlap": "unsat",
+    "observed_nonoverlap_failures": 0,
+    "observed_error_target_exceedances": 1927
+  },
+  {
+    "network": "madd-delete-6",
+    "abstract_nonoverlap": "sat",
+    "observed_nonoverlap_failures": 264,
+    "observed_error_target_exceedances": 0
+  }
+]
