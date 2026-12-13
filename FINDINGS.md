@@ -10,7 +10,7 @@ Over43,036network/input executions (14×3,074), an exact rational checker recons
 
 Four deletion variants passed the abstract nonoverlap property but exceeded their corresponding author-derived diagnostic error targets: ddadd-delete-1(2,622cases), ddadd-delete-3(2,775), madd-delete-1(2,481), madd-delete-5(1,927). Nonoverlap is therefore insufficient as a stand-alone review gate for these authored mutations. This does not refute the paper, which treats accuracy as a separate property.
 
-Deleting the final gate from madd produced264observed nonoverlap failures and an abstract SAT outcome. Deleting the final gate from ddadd also produced abstract SAT, but no nonoverlap failure in this corpus: it remains unresolved. The other seven mutations had no observed failure of either concrete target; no correctness claim follows. Every network had43exact-zero-sum cases, where relative error was left undefined and absolute error retained.
+Deleting the final gate from madd produced264observed nonoverlap failures and an abstract SAT outcome. Deleting the final gate from ddadd also produced abstract SAT, but no nonoverlap failure in this corpus: it remains unresolved. The other six mutations had no observed failure of either concrete target; no correctness claim follows. Every network had43exact-zero-sum cases, where relative error was left undefined and absolute error retained.
 
 ## Practical addition
 
