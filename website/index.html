@@ -8,6 +8,10 @@
       name="description"
       content="Step through floating-point accumulation networks. Separate property-specific proofs, concrete error witnesses, and unresolved cases."
     />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%233a263e%27/%3E%3Cpath d=%27M4 10h24M4 22h24M16 10v12%27 stroke=%27%23ffd084%27 stroke-width=%272%27/%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -44,7 +48,7 @@
           <p><strong>43,036</strong>exact-checked executions</p>
         </div>
       </section>
-      <section id="desk" aria-labelledby="desk-heading">
+      <section id="desk" tabindex="-1" aria-labelledby="desk-heading">
         <div class="section-top">
           <div>
             <p class="eyebrow">01 / A PROOF HAS A SCOPE</p>
@@ -75,7 +79,8 @@
                 max="3074"
                 value="1"
                 disabled
-              /><button id="load-case" disabled>Load input</button>
+              /><button id="load-case" disabled>Load input</button
+              ><button id="keep-case" hidden>Keep loaded input</button>
               <div class="witnesses">
                 <button id="error-witness" disabled>First error witness</button
                 ><button id="overlap-witness" disabled>
@@ -85,9 +90,9 @@
               <p id="case-error" role="status"></p>
             </div>
           </div>
-          <div class="circuit">
+          <div class="circuit case-output" hidden>
             <div class="circuit-top">
-              <p id="case-label">Saved input</p>
+              <p id="case-label" tabindex="-1">Saved input</p>
               <span id="stage-label">Stage 0</span>
             </div>
             <svg
@@ -103,7 +108,12 @@
                 Loading. An equivalent values table follows.
               </desc>
             </svg>
+            <p class="circuit-caption">
+              Final output keeps a and b. Wires c and d are discarded after the
+              last gate.
+            </p>
             <div class="step-controls">
+              <label>Inspect stage<select id="stage" disabled></select></label>
               <button id="back" disabled>← Previous</button
               ><button id="play" disabled>Play once</button
               ><button id="next" disabled>Next gate →</button
@@ -115,7 +125,7 @@
             <div class="wire-values" id="wire-values"></div>
           </div>
         </div>
-        <div class="verdict" aria-live="polite">
+        <div class="verdict case-output" hidden aria-live="polite">
           <h3>Final output on this input</h3>
           <p id="case-verdict">No input loaded.</p>
           <dl>
@@ -129,7 +139,7 @@
             </div>
           </dl>
         </div>
-        <details>
+        <details class="case-output" hidden>
           <summary>Read all stages and exact input values</summary>
           <p id="input-hex"></p>
           <div
@@ -157,7 +167,8 @@
         </details>
         <div class="notes">
           <label for="notes"
-            >Review notes <span>Stored only in this browser</span></label
+            >Review notes
+            <span>Shared across inputs in this browser</span></label
           ><textarea
             id="notes"
             rows="3"
@@ -168,6 +179,7 @@
             <button id="export" disabled>Export review · JSON</button
             ><button id="csv" disabled>Export trace · CSV</button
             ><button id="clear">Clear notes</button
+            ><button id="undo" disabled>Undo clear</button
             ><span id="notes-status" role="status"></span>
           </div>
         </div>
